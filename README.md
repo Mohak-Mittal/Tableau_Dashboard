@@ -112,7 +112,7 @@ Tableau_Dashboard/
 ├── 📁 assets/              🎞️ dashboard-slideshow.gif
 ├── 📁 Project_1/           🛍️ Retail sales
 │   ├── 📄 Readme.md
-│   ├── 📊 Book2.twb
+│   ├── 📊 Book1.twb
 │   └── 📁 images/          🖼️ Screenshot.png
 ├── 🐍 make_slideshow.py    Builds the GIF from every Project_*/images/Screenshot.png
 └── 📄 README.md
