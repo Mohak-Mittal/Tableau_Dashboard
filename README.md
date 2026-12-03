@@ -35,16 +35,20 @@ The first project analyses a **retail sales dataset** and answers five questions
 
 <br>
 
+<div align="center">
+
 <table>
   <tr>
-    <td align="center" width="100%">
-      <a href="Project_1/"><img src="Project_1/images/Screenshot.png" alt="Retail Sales Tableau dashboard" width="100%"></a>
+    <td align="center">
+      <a href="Project_1/"><img src="Project_1/images/Screenshot.png" alt="Retail Sales Tableau dashboard" width="200"></a>
       <br><sub><b>🛍️ Retail Sales</b></sub>
     </td>
   </tr>
 </table>
 
-<div align="center"><sub>Click the dashboard to open its project.</sub></div>
+<sub>Click any dashboard to open its project.</sub>
+
+</div>
 
 ---
 
