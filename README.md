@@ -4,12 +4,13 @@
 
 ### Raw data in. Interactive insights out.
 
-**2 projects · 2 datasets · 1 workflow**
+**2 projects · 2 datasets · 13 worksheets**
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Data_Source-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Projects](https://img.shields.io/badge/Projects-2-orange?style=for-the-badge)
+![Worksheets](https://img.shields.io/badge/Worksheets-13-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
 </div>
@@ -20,7 +21,7 @@
 
 A growing collection of Tableau projects, each one taking a raw dataset and turning it into **an interactive dashboard that actually tells you something.**
 
-The first project analyses a **retail sales dataset** and answers five questions on one screen: how profit moves over time, where costs sit by sales channel, who generates the profit, where sales come from geographically, and which cities balance volume and profit best. Each project folder has its own README covering the data source, the charts, and what to watch out for.
+**Retail Sales** answers five questions on one dashboard, from profit trends to city performance. **India Sales Analytics** explores 1,000 orders across eight worksheets, using filters, a city group and sales bins. Each project folder has its own README covering the data source, the charts, and what to watch out for.
 
 ---
 
@@ -41,6 +42,10 @@ The first project analyses a **retail sales dataset** and answers five questions
     <td align="center">
       <a href="Project_1/"><img src="Project_1/images/Screenshot.png" alt="Retail Sales Tableau dashboard" width="200"></a>
       <br><sub><b>🛍️ Retail Sales</b></sub>
+    </td>
+    <td align="center">
+      <a href="Project_2/"><img src="Project_2/images/Screenshot.png" alt="India Sales Analytics Tableau views" width="200"></a>
+      <br><sub><b>📈 India Sales Analytics</b></sub>
     </td>
   </tr>
 </table>
@@ -68,7 +73,7 @@ The first project analyses a **retail sales dataset** and answers five questions
 | | Project | Industry | Dataset | What it shows |
 |---|---|---|---|---|
 | 🛍️ | [**Retail Sales**](Project_1/) | Retail | `Retail_Sales_Dataset_100K.xlsx` | Profit trend, channel costs, gender split, sales by state, city performance |
-| 📈 | [**India Sales Analytics**](Project_2/) 🚧 | Sales | `India_Sales_Data_2025.xlsx` (synthetic) | In progress: category, monthly, top 10, location, share and sales vs profit views |
+| 📈 | [**India Sales Analytics**](Project_2/) | Sales | `India Sales Data 2025.xlsx` (synthetic) | Category, monthly, top 10, state, share, sales vs profit, city type and order value |
 
 ---
 
@@ -89,6 +94,21 @@ The first project analyses a **retail sales dataset** and answers five questions
 
 </details>
 
+<details>
+<summary><b>📈 Project 2 — India Sales Analytics</b></summary>
+
+<br>
+
+<a href="Project_2/"><img src="Project_2/images/Screenshot.png" alt="India Sales Analytics Tableau views" width="100%"></a>
+
+- **Electronics** brings in 67.52% of sales.
+- **October** is the strongest month and **June** the weakest.
+- **West Bengal** is the top state by sales.
+- **Non-Metro cities** account for about two thirds of sales.
+- **626 of 1,000 orders** are below ₹10,000.
+
+</details>
+
 ---
 
 ## 🛠️ Skills Showcased
@@ -99,6 +119,7 @@ The first project analyses a **retail sales dataset** and answers five questions
 ![Maps](https://img.shields.io/badge/Geographic_Maps-2ea44f?style=flat-square)
 ![Charts](https://img.shields.io/badge/Line_Pie_Bar_Scatter-F2C811?style=flat-square&logoColor=black)
 ![Filters](https://img.shields.io/badge/Filters-8250DF?style=flat-square)
+![Groups_and_Bins](https://img.shields.io/badge/Groups_%26_Bins-1F77B4?style=flat-square)
 ![Dates](https://img.shields.io/badge/Date_Aggregation-00A6A6?style=flat-square)
 ![Storytelling](https://img.shields.io/badge/Data_Storytelling-FF6F61?style=flat-square)
 
@@ -114,10 +135,11 @@ Tableau_Dashboard/
 │   ├── 📄 Readme.md
 │   ├── 📊 Book1.twb
 │   └── 📁 images/          🖼️ Screenshot.png
-├── 📁 Project_2/           📈 India sales analytics (in progress)
+├── 📁 Project_2/           📈 India sales analytics
 │   ├── 📄 Readme.md
-│   ├── 📗 India_Sales_Data_2025.xlsx
-│   └── 📁 images/
+│   ├── 📊 Sales_Analytics.twb
+│   ├── 📗 India Sales Data 2025.xlsx
+│   └── 📁 images/          🖼️ Screenshot.png
 ├── 🐍 make_slideshow.py    Builds the GIF from every Project_*/images/Screenshot.png
 └── 📄 README.md
 ```
