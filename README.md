@@ -4,13 +4,12 @@
 
 ### Raw data in. Interactive insights out.
 
-**1 dataset · 5 worksheets · 1 interactive dashboard · 1 workflow**
+**2 projects · 2 datasets · 1 workflow**
 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Data_Source-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Projects](https://img.shields.io/badge/Projects-1-orange?style=for-the-badge)
-![Worksheets](https://img.shields.io/badge/Worksheets-5-blueviolet?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-2-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
 </div>
@@ -69,6 +68,7 @@ The first project analyses a **retail sales dataset** and answers five questions
 | | Project | Industry | Dataset | What it shows |
 |---|---|---|---|---|
 | 🛍️ | [**Retail Sales**](Project_1/) | Retail | `Retail_Sales_Dataset_100K.xlsx` | Profit trend, channel costs, gender split, sales by state, city performance |
+| 📈 | [**India Sales Analytics**](Project_2/) 🚧 | Sales | `India_Sales_Data_2025.xlsx` (synthetic) | In progress: category, monthly, top 10, location, share and sales vs profit views |
 
 ---
 
@@ -114,6 +114,10 @@ Tableau_Dashboard/
 │   ├── 📄 Readme.md
 │   ├── 📊 Book1.twb
 │   └── 📁 images/          🖼️ Screenshot.png
+├── 📁 Project_2/           📈 India sales analytics (in progress)
+│   ├── 📄 Readme.md
+│   ├── 📗 India_Sales_Data_2025.xlsx
+│   └── 📁 images/
 ├── 🐍 make_slideshow.py    Builds the GIF from every Project_*/images/Screenshot.png
 └── 📄 README.md
 ```

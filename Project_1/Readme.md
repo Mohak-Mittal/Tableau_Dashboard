@@ -23,10 +23,10 @@ An interactive Tableau dashboard built on a **retail sales dataset** (`Retail_Sa
 
 | File | What it is |
 |---|---|
-| `Book2.twb` | Tableau workbook: 5 worksheets combined into 1 dashboard |
+| `Book1.twb` | Tableau workbook: 5 worksheets combined into 1 dashboard |
 | `images/` | Dashboard screenshots |
 
-> ⚠️ `Book2.twb` is an unpackaged workbook, so it stores the layout and queries, **not the data**. It reads from `Retail_Sales_Dataset_100K.xlsx` (sheet `Sales_Data`). Place that file in this folder, or re-point the data source in Tableau (**Data → Edit Data Source**), before opening.
+> ⚠️ `Book1.twb` is an unpackaged workbook, so it stores the layout and queries, **not the data**. It reads from `Retail_Sales_Dataset_100K.xlsx` (sheet `Sales_Data`). Place that file in this folder, or re-point the data source in Tableau (**Data → Edit Data Source**), before opening.
 
 ---
 
@@ -86,7 +86,7 @@ _Fill these in from your finished dashboard. Suggested prompts, one per chart:_
 
 1. Install Tableau Desktop or Tableau Public.
 2. Put `Retail_Sales_Dataset_100K.xlsx` in this folder.
-3. Open `Book2.twb` and, if prompted, point the data source to the Excel file.
+3. Open `Book1.twb` and, if prompted, point the data source to the Excel file.
 4. Go to **Dashboard 1**.
 
 ---
