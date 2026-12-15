@@ -15,7 +15,7 @@ The dashboard brings multiple analytical views together to provide a consolidate
 
 <div align="center">
 
-<img src="images/Screenshot.png" alt="India Sales Performance Dashboard 2025" width="100%">
+<img src="images/DashBoard_3.png" alt="India Sales Performance Dashboard 2025" width="100%">
 
 </div>
 
